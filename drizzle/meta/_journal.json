@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1761642223502,
+      "tag": "0000_broad_mac_gargan",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1761644603810,
+      "tag": "0001_sleepy_jamie_braddock",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1761726016757,
+      "tag": "0002_colossal_molecule_man",
+      "breakpoints": true
+    }
+  ]
+}
